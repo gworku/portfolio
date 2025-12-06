@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Inter, Outfit } from "next/font/google";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { ScrollProgress } from "@/components/ui/ScrollProgress";
+import { BackToTop } from "@/components/ui/BackToTop";
 import "./globals.css";
 
 const inter = Inter({
@@ -39,9 +41,11 @@ export default function RootLayout({
       <body
         className={`${inter.variable} ${outfit.variable} antialiased bg-brand-dark text-brand-secondary selection:bg-brand-primary selection:text-brand-dark`}
       >
+        <ScrollProgress />
         <Navbar />
         {children}
         <Footer />
+        <BackToTop />
       </body>
     </html>
   );
