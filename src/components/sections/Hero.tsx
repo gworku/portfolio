@@ -5,8 +5,11 @@ import Link from "next/link";
 export function Hero() {
     return (
         <section className="flex min-h-screen flex-col items-center justify-center p-6 text-center bg-brand-dark animate-fade-in relative overflow-hidden">
-            {/* Background Gradient Blob */}
-            <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-brand-primary/10 rounded-full blur-[100px] -z-10"></div>
+            {/* Background Grid Animation */}
+            <div className="absolute inset-0 z-0">
+                <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>
+                <div className="absolute left-0 right-0 top-0 -z-10 m-auto h-[310px] w-[310px] rounded-full bg-brand-primary opacity-20 blur-[100px]"></div>
+            </div>
 
             <div className="z-10 w-full max-w-4xl items-center justify-between font-sans text-sm flex flex-col">
                 <div className="mb-6 flex items-center gap-2 px-4 py-2 rounded-full bg-brand-secondary/10 border border-brand-secondary/20 text-brand-primary animate-slide-up">
