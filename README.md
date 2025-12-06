@@ -1,36 +1,71 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Girma Worku - Full-Stack AI Solutions Architect Portfolio
 
-## Getting Started
+This is a modern, high-performance personal portfolio website built with **Next.js 15 (App Router)**, **TypeScript**, and **Tailwind CSS v4**. It is designed to showcase the intersection of Data Science and Full-Stack Engineering.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+*   **Dynamic Project Case Studies**: Detailed pages for each project with "Challenge", "Solution", and "Result" sections (`/projects/[slug]`).
+*   **Technical Blog**: A markdown-based blog system to share insights (`/blog`).
+*   **Digital Resume**: A professional, printable resume page (`/resume`).
+*   **Responsive Design**: Mobile-first approach using Tailwind's latest features.
+*   **Animations**: Smooth transitions and scroll effects using `framer-motion`.
+*   **SEO Optimized**: Dynamic metadata and semantic HTML structure.
+
+## 🛠️ Tech Stack
+
+*   **Framework**: Next.js 15
+*   **Language**: TypeScript
+*   **Styling**: Tailwind CSS v4 (Bleeding Edge)
+*   **Icons**: Lucide React
+*   **Animations**: Framer Motion
+*   **Font**: Inter (Body) & Outfit (Headings) via `next/font`
+
+## 📂 Project Structure
+
+```
+src/
+├── app/                 # App Router pages
+│   ├── blog/            # Blog listing & detail pages
+│   ├── projects/        # Project detail pages
+│   ├── resume/          # Digital resume page
+│   ├── layout.tsx       # Root layout & Metadata
+│   └── page.tsx         # Home page (Hero, Featured, About, Contact)
+├── components/
+│   ├── layout/          # Navbar, Footer
+│   ├── sections/        # Home page sections (Hero, TechStack, etc.)
+│   └── ui/              # Reusable UI components (Button, Cards)
+└── lib/                 # Data files (projects.ts, posts.ts)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🏃‍♂️ Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1.  **Install dependencies**:
+    ```bash
+    npm install
+    ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2.  **Run the development server**:
+    ```bash
+    npm run dev
+    ```
 
-## Learn More
+3.  **Open in browser**:
+    Navigate to [http://localhost:3000](http://localhost:3000).
 
-To learn more about Next.js, take a look at the following resources:
+## 📝 Customization
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+*   **Projects**: Edit `src/lib/projects.ts` to add your real projects.
+*   **Blog Posts**: Edit `src/lib/posts.ts` to add blog articles.
+*   **Personal Info**: Update `src/app/resume/page.tsx` with your actual experience.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🚢 Deployment
 
-## Deploy on Vercel
+This project is optimized for deployment on **Vercel**.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1.  Push your code to a GitHub repository.
+2.  Import the project in Vercel.
+3.  Vercel will detect Next.js and deploy automatically.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+© 2025 Girma Worku.
