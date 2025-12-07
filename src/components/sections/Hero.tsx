@@ -1,5 +1,5 @@
 import { Button } from "../ui/Button";
-import { Github, Linkedin, Mail, FileText } from "lucide-react";
+import { Github, Linkedin, Mail } from "lucide-react";
 import Link from "next/link";
 
 export function Hero() {
@@ -21,11 +21,11 @@ export function Hero() {
                 </div>
 
                 <h1 className="text-5xl md:text-8xl font-bold tracking-tight text-white mb-6 font-heading animate-slide-up delay-100">
-                    Girma <span className="text-brand-primary">Worku</span>
+                    Girma Worku <span className="text-brand-primary">Assefa</span>
                 </h1>
 
                 <p className="text-xl md:text-3xl text-brand-secondary mb-8 font-mono animate-slide-up delay-200">
-                    Full-Stack <span className="text-white">AI Solutions</span> Architect
+                    Software Programmer & <span className="text-white">IT Leader</span>
                 </p>
 
                 <p className="text-lg text-brand-secondary max-w-2xl mx-auto mb-10 leading-relaxed animate-slide-up delay-300">
@@ -35,17 +35,14 @@ export function Hero() {
 
                 {/* Social Links */}
                 <div className="flex gap-6 mb-12 animate-slide-up delay-400">
-                    <Link href="https://github.com" target="_blank" className="text-brand-secondary hover:text-white transition-colors hover:scale-110 transform">
+                    <Link href="https://github.com/gworku" target="_blank" className="text-brand-secondary hover:text-white transition-colors hover:scale-110 transform">
                         <Github className="w-8 h-8" />
                     </Link>
-                    <Link href="https://linkedin.com" target="_blank" className="text-brand-secondary hover:text-white transition-colors hover:scale-110 transform">
+                    <Link href="https://www.linkedin.com/in/girma-worku-745a77219/" target="_blank" className="text-brand-secondary hover:text-white transition-colors hover:scale-110 transform">
                         <Linkedin className="w-8 h-8" />
                     </Link>
-                    <Link href="mailto:contact@girma.worku" className="text-brand-secondary hover:text-white transition-colors hover:scale-110 transform">
+                    <Link href="mailto:gworku3654@gmail.com" className="text-brand-secondary hover:text-white transition-colors hover:scale-110 transform">
                         <Mail className="w-8 h-8" />
-                    </Link>
-                    <Link href="/resume" className="text-brand-secondary hover:text-white transition-colors hover:scale-110 transform">
-                        <FileText className="w-8 h-8" />
                     </Link>
                 </div>
 

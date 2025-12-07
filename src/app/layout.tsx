@@ -19,15 +19,17 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Girma Worku | Full-Stack AI Solutions Architect",
+  title: "Girma Worku | Software Programmer & IT Leader",
   description:
-    "Girma Worku is a Full-Stack AI Solutions Architect specializing in building production-ready data products. Explore end-to-end MERN applications powered by advanced Machine Learning models.",
+    "Girma Worku Assefa is an experienced Software Programmer and IT Leader with a Master's in Data Science. Specializing in digital transformation, ERP implementation, and large-scale billing systems for the public sector.",
   keywords: [
-    "Full-Stack AI Developer",
-    "Machine Learning Engineer Portfolio",
-    "React Data Visualization Expert",
-    "Deploying AI Models to Web",
-    "Data Science Product Developer",
+    "Software Programmer Ethiopia",
+    "IT Leadership",
+    "ERP Implementation",
+    "Public Sector Digital Transformation",
+    "Data Science",
+    "Utility Billing Systems",
+    "Full-Stack Development",
   ],
 };
 

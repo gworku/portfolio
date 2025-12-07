@@ -18,7 +18,7 @@ export function Footer() {
                             </span>
                         </Link>
                         <p className="text-brand-secondary text-sm leading-relaxed">
-                            Building the future of intelligence with Full-Stack Engineering and Data Science.
+                            Driving digital transformation in the public sector with enterprise systems and data solutions.
                         </p>
                     </div>
 
@@ -27,10 +27,9 @@ export function Footer() {
                         <h4 className="text-white font-bold mb-4">Navigation</h4>
                         <ul className="space-y-2">
                             <li><Link href="/" className="text-brand-secondary hover:text-brand-primary text-sm transition-colors">Home</Link></li>
-                            <li><Link href="/#projects" className="text-brand-secondary hover:text-brand-primary text-sm transition-colors">Projects</Link></li>
                             <li><Link href="/#about" className="text-brand-secondary hover:text-brand-primary text-sm transition-colors">About</Link></li>
+                            <li><Link href="/#projects" className="text-brand-secondary hover:text-brand-primary text-sm transition-colors">Projects</Link></li>
                             <li><Link href="/blog" className="text-brand-secondary hover:text-brand-primary text-sm transition-colors">Blog</Link></li>
-                            <li><Link href="/resume" className="text-brand-secondary hover:text-brand-primary text-sm transition-colors">Resume</Link></li>
                         </ul>
                     </div>
 
@@ -38,10 +37,10 @@ export function Footer() {
                     <div>
                         <h4 className="text-white font-bold mb-4">Services</h4>
                         <ul className="space-y-2">
-                            <li className="text-brand-secondary text-sm">Full-Stack Development</li>
-                            <li className="text-brand-secondary text-sm">AI/ML Integration</li>
-                            <li className="text-brand-secondary text-sm">Data Science Pipelines</li>
-                            <li className="text-brand-secondary text-sm">System Architecture</li>
+                            <li className="text-brand-secondary text-sm">ERP Implementation</li>
+                            <li className="text-brand-secondary text-sm">Billing Systems</li>
+                            <li className="text-brand-secondary text-sm">IT Infrastructure</li>
+                            <li className="text-brand-secondary text-sm">Data Analytics</li>
                         </ul>
                     </div>
 
@@ -49,14 +48,11 @@ export function Footer() {
                     <div>
                         <h4 className="text-white font-bold mb-4">Connect</h4>
                         <div className="flex gap-4">
-                            <Link href="#" className="p-2 bg-brand-secondary/10 rounded-lg text-brand-secondary hover:bg-brand-primary hover:text-brand-dark transition-all">
+                            <Link href="https://github.com/gworku" target="_blank" className="p-2 bg-brand-secondary/10 rounded-lg text-brand-secondary hover:bg-brand-primary hover:text-brand-dark transition-all">
                                 <Github className="w-5 h-5" />
                             </Link>
-                            <Link href="#" className="p-2 bg-brand-secondary/10 rounded-lg text-brand-secondary hover:bg-brand-primary hover:text-brand-dark transition-all">
+                            <Link href="https://www.linkedin.com/in/girma-worku-745a77219/" target="_blank" className="p-2 bg-brand-secondary/10 rounded-lg text-brand-secondary hover:bg-brand-primary hover:text-brand-dark transition-all">
                                 <Linkedin className="w-5 h-5" />
-                            </Link>
-                            <Link href="#" className="p-2 bg-brand-secondary/10 rounded-lg text-brand-secondary hover:bg-brand-primary hover:text-brand-dark transition-all">
-                                <Twitter className="w-5 h-5" />
                             </Link>
                         </div>
                     </div>

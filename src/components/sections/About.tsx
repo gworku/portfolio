@@ -5,24 +5,46 @@ import { Briefcase } from "lucide-react";
 
 const EXPERIENCE = [
     {
-        role: "Senior Full-Stack AI Engineer",
-        company: "Tech Solutions Inc.",
-        period: "2023 - Present",
-        description: "Leading the development of enterprise-grade AI applications. integrating LLMs with scalable MERN stack architectures.",
+        role: "Software Programmer & Technical Lead",
+        company: "Oromia Water and Energy Bureau",
+        period: "June 2022 - Present",
+        description: "Spearheading the digital transformation of utility services. Architected and deployed a centralized billing ecosystem serving 420,000+ customers across 30+ towns, driving a massive tick-up in revenue realization.",
     },
     {
-        role: "Data Scientist & ML Engineer",
-        company: "DataCorp",
-        period: "2021 - 2023",
-        description: "Developed predictive models for customer churn and demand forecasting. Deployed models using Docker and Kubernetes.",
+        role: "System Administrator",
+        company: "Sebeta Town Water Supply Enterprises",
+        period: "March 2021 - June 2022",
+        description: "Modernized enterprise IT infrastructure and championed process automation. Achieved a 50% reduction in workflow latency and secured critical data assets through robust risk management protocols.",
     },
     {
-        role: "Management Information Systems (MIS) Specialist",
-        company: "Regional Bureau",
-        period: "2018 - 2021",
-        description: "Managed large-scale data systems and optimized database queries for reporting dashboards. Spearheaded digital transformation initiatives.",
+        role: "HMIS Officer",
+        company: "Sebeta Hawas Woreda Health Office",
+        period: "Nov 2012 - July 2020",
+        description: "Pioneered data-driven governance in the health sector. Deployed multi-site HMIS solutions that empowered leadership with real-time analytics for improved service delivery and resource allocation.",
     },
 ];
+
+const EDUCATION = [
+    {
+        degree: "M.Sc. in Data Science",
+        school: "Emerlad International College",
+        period: "Jan 2024 - June 2025",
+    },
+    {
+        degree: "B.Sc. in Management Information Systems",
+        school: "Arsi University",
+        period: "2016 - 2019",
+    },
+];
+
+const CERTIFICATIONS = [
+    { name: "AI Mastery", issuer: "10 Academy with Kifiya" },
+    { name: "Full Stack Web App Development", issuer: "Evangadi.inc Boot Camp" },
+    { name: "GIS", issuer: "Ethiopian Water Technology Institute" },
+    { name: "Field Level Leadership", issuer: "Addis Ababa WSSE and World Bank" },
+];
+
+const LANGUAGES = ["Afaan Oromoo", "English", "Amharic"];
 
 export function About() {
     return (
@@ -37,28 +59,40 @@ export function About() {
                         transition={{ duration: 0.6 }}
                         viewport={{ once: true }}
                     >
+                        {/* Profile Picture */}
+                        <div className="mb-8 flex justify-center lg:justify-start">
+                            <div className="relative">
+                                <div className="absolute inset-0 bg-brand-primary/20 rounded-full blur-2xl"></div>
+                                <img
+                                    src="/profile-photo.jpg"
+                                    alt="Girma Worku Assefa"
+                                    className="relative w-48 h-48 rounded-full object-cover border-4 border-brand-primary/30 shadow-2xl"
+                                />
+                            </div>
+                        </div>
+
                         <h2 className="text-3xl md:text-5xl font-bold text-white mb-6 font-heading">
                             About <span className="text-brand-primary">Me</span>
                         </h2>
                         <div className="space-y-6 text-lg text-brand-secondary leading-relaxed">
                             <p>
-                                I am a <strong>Full-Stack AI Solutions Architect</strong> with a unique background bridging the gap between raw data and finished products.
+                                I am a strategic <strong>Software Programmer & IT Leader</strong> with over 12 years of experience driving large-scale digital transformation in the public sector.
                             </p>
                             <p>
-                                My journey began in <strong>Management Information Systems (MIS)</strong>, where I learned the importance of data integrity and business logic. I then pivoted to <strong>Data Science</strong>, mastering the art of extracting insights from complex datasets.
+                                With a <strong>Master&apos;s in Data Science</strong> and a deep background in MIS, I specialize in bridging the gap between legacy infrastructure and modern, cloud-native solutions. I have successfully architected and deployed critical billing and ERP systems that serve hundreds of thousands of users.
                             </p>
                             <p>
-                                However, I realized that a model is only as valuable as the application delivering it. This drove me to master <strong>Full-Stack Engineering</strong>. Today, I don&apos;t just build models; I build the entire ecosystem around them—scalable, secure, and user-centric.
+                                My expertise lies in building systems that don&apos;t just &quot;work&quot; but drive measurable business growth—optimizing revenue collection, streamlining operations, and enabling data-driven decision-making at an enterprise scale.
                             </p>
 
                             <div className="flex gap-4 mt-8">
                                 <div className="p-4 bg-brand-secondary/5 rounded-xl border border-brand-secondary/10 flex-1 text-center">
-                                    <h3 className="text-3xl font-bold text-white mb-1">5+</h3>
+                                    <h3 className="text-3xl font-bold text-white mb-1">12+</h3>
                                     <p className="text-sm text-brand-primary">Years Experience</p>
                                 </div>
                                 <div className="p-4 bg-brand-secondary/5 rounded-xl border border-brand-secondary/10 flex-1 text-center">
-                                    <h3 className="text-3xl font-bold text-white mb-1">20+</h3>
-                                    <p className="text-sm text-brand-primary">Projects Delivered</p>
+                                    <h3 className="text-3xl font-bold text-white mb-1">Large-Scale</h3>
+                                    <p className="text-sm text-brand-primary">Systems Deployed</p>
                                 </div>
                             </div>
                         </div>
@@ -102,6 +136,53 @@ export function About() {
                                     </p>
                                 </div>
                             ))}
+                        </div>
+
+                        {/* Education Section */}
+                        <div className="mt-16">
+                            <h3 className="text-2xl font-bold text-white mb-8 flex items-center gap-2">
+                                Education
+                            </h3>
+                            <div className="space-y-8">
+                                {EDUCATION.map((edu, index) => (
+                                    <div key={index} className="bg-brand-secondary/5 p-6 rounded-xl border border-brand-secondary/10 hover:border-brand-primary/30 transition-colors">
+                                        <div className="flex justify-between items-start mb-2">
+                                            <h4 className="text-lg font-bold text-white">{edu.degree}</h4>
+                                            <span className="text-xs font-mono text-brand-primary bg-brand-primary/10 px-2 py-1 rounded">{edu.period}</span>
+                                        </div>
+                                        <p className="text-brand-secondary">{edu.school}</p>
+                                    </div>
+                                ))}
+                            </div>
+                        </div>
+                        {/* Certifications & Languages */}
+                        <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 gap-8">
+                            <div>
+                                <h3 className="text-2xl font-bold text-white mb-6 flex items-center gap-2">
+                                    Certifications
+                                </h3>
+                                <ul className="space-y-4">
+                                    {CERTIFICATIONS.map((cert) => (
+                                        <li key={cert.name} className="flex flex-col">
+                                            <span className="text-brand-primary font-bold">{cert.name}</span>
+                                            <span className="text-sm text-brand-secondary/80">{cert.issuer}</span>
+                                        </li>
+                                    ))}
+                                </ul>
+                            </div>
+
+                            <div>
+                                <h3 className="text-2xl font-bold text-white mb-6 flex items-center gap-2">
+                                    Languages
+                                </h3>
+                                <div className="flex flex-wrap gap-2">
+                                    {LANGUAGES.map((lang) => (
+                                        <span key={lang} className="px-3 py-1 rounded-full bg-brand-secondary/10 text-brand-secondary border border-brand-secondary/20 text-sm font-mono">
+                                            {lang}
+                                        </span>
+                                    ))}
+                                </div>
+                            </div>
                         </div>
                     </motion.div>
 

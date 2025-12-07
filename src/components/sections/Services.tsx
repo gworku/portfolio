@@ -5,28 +5,28 @@ import { Brain, BarChart3, Code2, Database } from "lucide-react";
 
 const SERVICES = [
     {
-        icon: Brain,
-        title: "AI & Machine Learning",
-        description: "Custom model development (NLP, Computer Vision) and deployment. Transforming raw data into predictive insights.",
-        tags: ["PyTorch", "Scikit", "LLMs"],
-    },
-    {
         icon: Code2,
-        title: "Full-Stack Engineering",
-        description: "End-to-end web application development. scalable microservices, and interactive frontends using modern frameworks.",
-        tags: ["Next.js", "Node.js", "FastAPI"],
+        title: "Enterprise System Implementation",
+        description: "End-to-end deployment of ERP systems, billing platforms, and payment gateways. Specializing in large-scale public sector digital transformation.",
+        tags: ["ERP", "Banking APIs", "Microservices"],
     },
     {
         icon: Database,
-        title: "Data Architecture",
-        description: "Designing robust ETL pipelines, data lakes, and warehouses. ensuring data quality and accessibility.",
-        tags: ["Snowflake", "dbt", "PostgreSQL"],
+        title: "IT Infrastructure & Administration",
+        description: "Managing enterprise IT infrastructure including servers, networks, and databases. Ensuring high availability, security, and compliance.",
+        tags: ["SQL", "PostgreSQL", "System Admin"],
     },
     {
         icon: BarChart3,
-        title: "Analytics Dashboards",
-        description: "Interactive data visualization and business intelligence tools. Making complex data understandable.",
-        tags: ["D3.js", "Tableau", "Recharts"],
+        title: "Data Analytics & BI Solutions",
+        description: "Building interactive dashboards and reporting tools for data-driven decision-making. Expertise in HMIS and operational analytics.",
+        tags: ["Tableau", "Data Visualization", "HMIS"],
+    },
+    {
+        icon: Brain,
+        title: "Digital Transformation Strategy",
+        description: "Leading organizational change through technology adoption. Process automation, workflow optimization, and staff training programs.",
+        tags: ["Process Automation", "Change Management", "Training"],
     },
 ];
 

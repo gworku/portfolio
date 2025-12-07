@@ -36,8 +36,8 @@ export default function ProjectsPage() {
                             key={cat}
                             onClick={() => setFilter(cat)}
                             className={`px-4 py-2 rounded-full text-sm font-bold transition-all ${filter === cat
-                                    ? "bg-brand-primary text-brand-dark shadow-lg shadow-brand-primary/25"
-                                    : "bg-brand-secondary/10 text-brand-secondary hover:bg-brand-secondary/20 border border-brand-secondary/10"
+                                ? "bg-brand-primary text-brand-dark shadow-lg shadow-brand-primary/25"
+                                : "bg-brand-secondary/10 text-brand-secondary hover:bg-brand-secondary/20 border border-brand-secondary/10"
                                 }`}
                         >
                             {cat}
@@ -48,7 +48,7 @@ export default function ProjectsPage() {
                 {/* Projects Grid */}
                 <motion.div layout className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                     <AnimatePresence>
-                        {filteredProjects.map((project) => (
+                        {filteredProjects.map((project, index) => (
                             <motion.div
                                 key={project.slug}
                                 layout
@@ -57,7 +57,7 @@ export default function ProjectsPage() {
                                 exit={{ opacity: 0, scale: 0.9 }}
                                 transition={{ duration: 0.2 }}
                             >
-                                <ProjectCard {...project} />
+                                <ProjectCard index={index} {...project} />
                             </motion.div>
                         ))}
                     </AnimatePresence>

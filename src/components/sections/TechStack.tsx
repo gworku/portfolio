@@ -1,18 +1,19 @@
 export const TECH_STACK = [
-    { name: "Python", category: "AI/ML" },
-    { name: "TensorFlow", category: "AI/ML" },
-    { name: "PyTorch", category: "AI/ML" },
-    { name: "Scikit-Learn", category: "AI/ML" },
+    { name: "Python", category: "AI/Data" },
     { name: "React", category: "Frontend" },
-    { name: "Next.js", category: "Frontend" },
-    { name: "Tailwind CSS", category: "Frontend" },
     { name: "Node.js", category: "Backend" },
-    { name: "Express", category: "Backend" },
-    { name: "FastAPI", category: "Backend" },
-    { name: "PostgreSQL", category: "Database" },
-    { name: "MongoDB", category: "Database" },
-    { name: "Docker", category: "DevOps" },
-    { name: "AWS", category: "DevOps" },
+    { name: "Express.js", category: "Backend" },
+    { name: "Socket.io", category: "Backend" },
+    { name: "GraphQL", category: "Backend" },
+    { name: "Pandas", category: "Data" },
+    { name: "Tableau", category: "Data" },
+    { name: "SQL", category: "Data" },
+    { name: "RAG", category: "AI/ML" },
+    { name: "Generative AI", category: "AI/ML" },
+    { name: "Scrum", category: "Process" },
+    { name: "JIRA", category: "Tools" },
+    { name: "Product Dev", category: "Process" },
+    { name: "Docker", category: "DevOps" }, // Kept one devops skill as it's often implied/needed
 ];
 
 export function TechStack() {

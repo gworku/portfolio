@@ -29,7 +29,7 @@ export function Contact() {
                                 </div>
                                 <div>
                                     <h4 className="text-white font-bold mb-1">Email Me</h4>
-                                    <p className="text-brand-secondary">contact@girma.worku</p>
+                                    <p className="text-brand-secondary">gworku3654@gmail.com</p>
                                     <p className="text-brand-secondary text-sm mt-1">Response within 24 hours</p>
                                 </div>
                             </div>
@@ -40,8 +40,8 @@ export function Contact() {
                                 </div>
                                 <div>
                                     <h4 className="text-white font-bold mb-1">Call Me</h4>
-                                    <p className="text-brand-secondary">+1 (555) 123-4567</p>
-                                    <p className="text-brand-secondary text-sm mt-1">Mon-Fri, 9am-6pm EST</p>
+                                    <p className="text-brand-secondary">+251 936 540 837</p>
+                                    <p className="text-brand-secondary text-sm mt-1">Addis Ababa, Ethiopia</p>
                                 </div>
                             </div>
 
@@ -51,8 +51,8 @@ export function Contact() {
                                 </div>
                                 <div>
                                     <h4 className="text-white font-bold mb-1">Location</h4>
-                                    <p className="text-brand-secondary">Available for Remote Work</p>
-                                    <p className="text-brand-secondary text-sm mt-1">Worldwide</p>
+                                    <p className="text-brand-secondary">Ethiopia</p>
+                                    <p className="text-brand-secondary text-sm mt-1">Available for Remote Work</p>
                                 </div>
                             </div>
                         </div>

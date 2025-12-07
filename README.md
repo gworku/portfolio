@@ -1,71 +1,150 @@
-# Girma Worku - Full-Stack AI Solutions Architect Portfolio
+# Girma Worku Assefa - Software Programmer & IT Leader Portfolio
 
-This is a modern, high-performance personal portfolio website built with **Next.js 15 (App Router)**, **TypeScript**, and **Tailwind CSS v4**. It is designed to showcase the intersection of Data Science and Full-Stack Engineering.
+A modern, professional portfolio website showcasing 12+ years of experience in digital transformation, enterprise systems, and data-driven solutions for the public sector. Built with **Next.js 15**, **TypeScript**, and **Tailwind CSS**.
 
-## 🚀 Features
+## 🚀 Live Demo
 
-*   **Dynamic Project Case Studies**: Detailed pages for each project with "Challenge", "Solution", and "Result" sections (`/projects/[slug]`).
-*   **Technical Blog**: A markdown-based blog system to share insights (`/blog`).
-*   **Digital Resume**: A professional, printable resume page (`/resume`).
-*   **Responsive Design**: Mobile-first approach using Tailwind's latest features.
-*   **Animations**: Smooth transitions and scroll effects using `framer-motion`.
-*   **SEO Optimized**: Dynamic metadata and semantic HTML structure.
+Visit the portfolio: [http://localhost:3000](http://localhost:3000)
+
+## ✨ Features
+
+### **Interactive Project Demos**
+- **Fraud Detection System**: ML-powered transaction security simulator
+- **Credit Risk Scoring**: Basel II-compliant BNPL credit calculator
+- **RAG Chatbot**: AI-powered financial complaints assistant
+- **Telegram Data Platform**: Real-time health analytics dashboard
+
+### **Professional Sections**
+- **Hero Section**: Dynamic introduction with social links
+- **Tech Stack**: Visual showcase of technical expertise
+- **Services**: Enterprise systems, IT infrastructure, data analytics, and digital transformation
+- **Featured Projects**: 5 real-world projects from GitHub with detailed case studies
+- **About Me**: Professional summary, experience timeline, certifications, and languages
+- **Contact Form**: Direct communication channel
+
+### **Technical Excellence**
+- ⚡ **Server-Side Rendering** with Next.js 15 App Router
+- 🎨 **Modern UI/UX** with Framer Motion animations
+- 📱 **Fully Responsive** design for all devices
+- ♿ **Accessible** with semantic HTML and ARIA labels
+- 🔍 **SEO Optimized** with dynamic metadata
+- 🎯 **Type-Safe** with TypeScript
 
 ## 🛠️ Tech Stack
 
-*   **Framework**: Next.js 15
-*   **Language**: TypeScript
-*   **Styling**: Tailwind CSS v4 (Bleeding Edge)
-*   **Icons**: Lucide React
-*   **Animations**: Framer Motion
-*   **Font**: Inter (Body) & Outfit (Headings) via `next/font`
+- **Framework**: Next.js 15 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS v4
+- **Icons**: Lucide React
+- **Animations**: Framer Motion
+- **Fonts**: Inter (Body) & Outfit (Headings)
 
 ## 📂 Project Structure
 
 ```
-src/
-├── app/                 # App Router pages
-│   ├── blog/            # Blog listing & detail pages
-│   ├── projects/        # Project detail pages
-│   ├── resume/          # Digital resume page
-│   ├── layout.tsx       # Root layout & Metadata
-│   └── page.tsx         # Home page (Hero, Featured, About, Contact)
-├── components/
-│   ├── layout/          # Navbar, Footer
-│   ├── sections/        # Home page sections (Hero, TechStack, etc.)
-│   └── ui/              # Reusable UI components (Button, Cards)
-└── lib/                 # Data files (projects.ts, posts.ts)
+portfolio/
+├── src/
+│   ├── app/
+│   │   ├── demo/[slug]/      # Interactive project demos
+│   │   ├── privacy/          # Privacy policy
+│   │   ├── terms/            # Terms of service
+│   │   ├── layout.tsx        # Root layout with metadata
+│   │   └── page.tsx          # Homepage
+│   ├── components/
+│   │   ├── demos/            # Interactive demo components
+│   │   │   ├── FraudDetectionDemo.tsx
+│   │   │   ├── CreditRiskDemo.tsx
+│   │   │   ├── RAGChatbotDemo.tsx
+│   │   │   └── TelegramDataDemo.tsx
+│   │   ├── layout/           # Navbar, Footer
+│   │   ├── sections/         # Homepage sections
+│   │   │   ├── Hero.tsx
+│   │   │   ├── TechStack.tsx
+│   │   │   ├── Services.tsx
+│   │   │   ├── FeaturedProjects.tsx
+│   │   │   ├── About.tsx
+│   │   │   └── Contact.tsx
+│   │   └── ui/               # Reusable components
+│   └── lib/
+│       └── projects.ts       # Project data
+└── public/                   # Static assets
 ```
 
 ## 🏃‍♂️ Getting Started
 
-1.  **Install dependencies**:
-    ```bash
-    npm install
-    ```
+### Prerequisites
+- Node.js 18+ and npm
 
-2.  **Run the development server**:
-    ```bash
-    npm run dev
-    ```
+### Installation
 
-3.  **Open in browser**:
-    Navigate to [http://localhost:3000](http://localhost:3000).
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/gworku/portfolio.git
+   cd portfolio
+   ```
 
-## 📝 Customization
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
-*   **Projects**: Edit `src/lib/projects.ts` to add your real projects.
-*   **Blog Posts**: Edit `src/lib/posts.ts` to add blog articles.
-*   **Personal Info**: Update `src/app/resume/page.tsx` with your actual experience.
+3. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+
+4. **Open in browser**:
+   Navigate to [http://localhost:3000](http://localhost:3000)
+
+## 🎯 Featured Projects
+
+All projects are linked to real GitHub repositories:
+
+1. **E-Commerce Fraud Detection System** - ML-powered transaction security
+2. **Credit Risk Scoring for BNPL** - Basel II-compliant lending model
+3. **RAG-Powered Financial Complaints Chatbot** - AI assistant for compliance
+4. **Ethiopian Medical Data Warehouse** - End-to-end health analytics platform
+5. **Telegram Health Data Pipeline** - Simplified medical analytics
+
+Each project includes:
+- Detailed challenge/solution/outcome narratives
+- Technical deep dives
+- Interactive demos
+- GitHub repository links
+
+## 🔗 Links
+
+- **GitHub**: [github.com/gworku](https://github.com/gworku)
+- **LinkedIn**: [linkedin.com/in/girma-worku-745a77219](https://www.linkedin.com/in/girma-worku-745a77219/)
+- **Email**: gworku3654@gmail.com
 
 ## 🚢 Deployment
 
-This project is optimized for deployment on **Vercel**.
+### Vercel (Recommended)
 
-1.  Push your code to a GitHub repository.
-2.  Import the project in Vercel.
-3.  Vercel will detect Next.js and deploy automatically.
+1. Push your code to GitHub
+2. Import the project in [Vercel](https://vercel.com)
+3. Vercel will auto-detect Next.js and deploy
+
+### Build for Production
+
+```bash
+npm run build
+npm start
+```
+
+## 📝 Customization
+
+- **Projects**: Edit `src/lib/projects.ts`
+- **Personal Info**: Update `src/components/sections/About.tsx`
+- **Services**: Modify `src/components/sections/Services.tsx`
+- **Contact**: Update `src/components/sections/Contact.tsx`
+- **Metadata**: Edit `src/app/layout.tsx`
+
+## 📄 License
+
+© 2025 Girma Worku Assefa. All rights reserved.
 
 ---
 
-© 2025 Girma Worku.
+**Built with ❤️ using Next.js, TypeScript, and Tailwind CSS**

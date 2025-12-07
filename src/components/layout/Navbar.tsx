@@ -7,10 +7,9 @@ import { Button } from "@/components/ui/Button";
 
 const navLinks = [
     { name: "Home", href: "/" },
-    { name: "Projects", href: "/#projects" },
     { name: "About", href: "/#about" },
+    { name: "Projects", href: "/#projects" },
     { name: "Blog", href: "/blog" },
-    { name: "Resume", href: "/resume" },
 ];
 
 export function Navbar() {
@@ -28,8 +27,8 @@ export function Navbar() {
     return (
         <nav
             className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrolled
-                    ? "bg-brand-dark/80 backdrop-blur-md border-b border-brand-secondary/20 py-4"
-                    : "bg-transparent py-6"
+                ? "bg-brand-dark/80 backdrop-blur-md border-b border-brand-secondary/20 py-4"
+                : "bg-transparent py-6"
                 }`}
         >
             <div className="container mx-auto px-6 flex items-center justify-between">

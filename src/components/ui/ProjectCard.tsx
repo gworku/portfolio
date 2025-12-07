@@ -80,18 +80,14 @@ export function ProjectCard({
                 {/* Actions - We need to make these clickable above the card link */}
                 <div className="flex items-center justify-between mt-auto pointer-events-auto">
                     <div className="flex items-center gap-4">
-                        {demoUrl && (
-                            <a
-                                href={demoUrl}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="flex items-center gap-2 text-sm font-bold text-white hover:text-brand-primary transition-colors z-20"
-                            >
-                                <ExternalLink className="w-4 h-4" />
-                                Live Demo
-                            </a>
-                        )}
-                        {repoUrl && (
+                        <Link
+                            href={`/demo/${slug}`}
+                            className="flex items-center gap-2 text-sm font-bold text-white hover:text-brand-primary transition-colors z-20"
+                        >
+                            <ExternalLink className="w-4 h-4" />
+                            View Demo
+                        </Link>
+                        {repoUrl && repoUrl !== "#" && (
                             <a
                                 href={repoUrl}
                                 target="_blank"
