@@ -1,9 +1,10 @@
 import { MetadataRoute } from "next";
 import { PROJECTS } from "@/lib/projects";
 import { BLOG_POSTS } from "@/lib/posts";
+import { siteConfig } from "@/lib/site-config";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = "https://girma.worku"; // Replace with actual domain
+    const baseUrl = siteConfig.url;
 
     // Static Pages
     const routes = [

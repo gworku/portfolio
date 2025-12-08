@@ -4,6 +4,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { ScrollProgress } from "@/components/ui/ScrollProgress";
 import { BackToTop } from "@/components/ui/BackToTop";
+import { siteConfig } from "@/lib/site-config";
 import "./globals.css";
 
 const inter = Inter({
@@ -19,9 +20,9 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Girma Worku | Software Programmer & IT Leader",
-  description:
-    "Girma Worku Assefa is an experienced Software Programmer and IT Leader with a Master's in Data Science. Specializing in digital transformation, ERP implementation, and large-scale billing systems for the public sector.",
+  metadataBase: new URL(siteConfig.url),
+  title: siteConfig.title,
+  description: siteConfig.description,
   keywords: [
     "Software Programmer Ethiopia",
     "IT Leadership",

@@ -4,7 +4,9 @@ A modern, professional portfolio website showcasing 12+ years of experience in d
 
 ## 🚀 Live Demo
 
-Visit the portfolio: [http://localhost:3000](http://localhost:3000)
+Visit the portfolio: [Deploy to Vercel to get live URL](https://vercel.com)
+
+**After deployment, update `src/lib/site-config.ts` with your actual domain URL.**
 
 ## ✨ Features
 
