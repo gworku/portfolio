@@ -70,7 +70,7 @@ export function Testimonials() {
                             <Quote className="absolute top-8 right-8 text-brand-secondary/10 w-12 h-12 group-hover:text-brand-primary/10 transition-colors" />
 
                             <p className="text-brand-secondary mb-6 leading-relaxed relative z-10">
-                                "{t.quote}"
+                                &ldquo;{t.quote}&rdquo;
                             </p>
 
                             <div className="flex items-center gap-4">

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
-import React, { useRef } from "react";
+import React from "react";
 
 export function TiltCard({ children, className }: { children: React.ReactNode; className?: string }) {
     const x = useMotionValue(0);

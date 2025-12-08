@@ -22,12 +22,11 @@ export function ProjectCard({
     description,
     tags,
     image,
-    demoUrl,
     repoUrl,
     category,
     index,
     slug,
-}: ProjectCardProps) {
+}: Omit<ProjectCardProps, 'demoUrl'>) {
     return (
         <motion.div
             initial={{ opacity: 0, y: 50 }}

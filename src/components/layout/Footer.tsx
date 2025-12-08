@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Github, Linkedin, Twitter, Code2 } from "lucide-react";
+import { Github, Linkedin, Code2 } from "lucide-react";
 
 export function Footer() {
     return (
